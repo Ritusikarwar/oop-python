@@ -19,7 +19,6 @@
 #     def get_num(self):
 #         return self.__num
 
-
 # class Child(Parent):
 #     def __init__(self, val, num):
 #         self.__val = val
